@@ -1,0 +1,7 @@
+{
+  "name": "PawManager AI",
+  "description": "A smart pet boarding management system with AI-assisted profiling and calendar scheduling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
